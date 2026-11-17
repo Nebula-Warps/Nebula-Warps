@@ -42,4 +42,4 @@ A custom implementation of core statistical formulas (Mean, Median, Mode, Range)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/ye-yint-7a1370448)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/omori_lma)
 
-*"Knowledge is infinite. Nobody will ever master anything. That's what I like about it. I can always study a new thing."*
+*If you won't save yourself who will?*
