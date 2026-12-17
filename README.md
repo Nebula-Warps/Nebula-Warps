@@ -7,7 +7,7 @@ I am a relentless learner obsessed with the intersection of software and hardwar
 My goal isn't just to write code, it's to build intelligent, physical systems. I am currently working towards mastering the **Quadrinity of Engineering: Computer, Electrical, Mechanical, and Aerospace.**
 
 - 🔭 **I’m currently working on:** An AI-powered drone built from scratch and my first agent.
-- 🌱 **I’m currently learning:** Data Structures & Algorithms, Arduino, and Harvard's CS50x.
+- 🌱 **I’m currently learning:** Data Structures & Algorithms, Embedded Systems, Compiling Architectures and Harvard's CS50x.
 - 💬 **Ask me about:** Python, Lua, Arduino, C, C++ or my journey into self-taught engineering. 
 
 ---
