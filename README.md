@@ -8,8 +8,7 @@ My goal isn't just to write code, it's to build intelligent, physical systems. I
 
 - 🔭 **I’m currently working on:** An AI-powered drone built from scratch and a Gamified Virtual Pet Habit Tracker.
 - 🌱 **I’m currently learning:** Data Structures & Algorithms, Arduino, and Harvard's CS50x.
-- 💬 **Ask me about:** Python, Lua, Arduino, C, C++ or my journey into self-taught engineering.
-- ⚡ **Fun fact:** Potential is not defined by words it's defined by your peak. So don't ever let yourself peak. 
+- 💬 **Ask me about:** Python, Lua, Arduino, C, C++ or my journey into self-taught engineering. 
 
 ---
 
